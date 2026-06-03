@@ -1,0 +1,20 @@
+{
+  "warm_male": {
+    "name": "温和男声",
+    "name_en": "Warm Male",
+    "seed": 2,
+    "description": "沉稳温和的男性声音，适合叙述和对话"
+  },
+  "lively_female": {
+    "name": "活泼女声",
+    "name_en": "Lively Female",
+    "seed": 37,
+    "description": "活泼开朗的女性声音，适合闲聊和互动"
+  },
+  "deep_male": {
+    "name": "低沉男声",
+    "name_en": "Deep Male",
+    "seed": 88,
+    "description": "低沉有力的男性声音，适合播报和讲解"
+  }
+}
